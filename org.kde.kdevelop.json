@@ -162,6 +162,7 @@
                         "type": "anitya",
                         "project-id": 8763,
                         "stable-only": true,
+                        "is-important": true,
                         "url-template": "https://download.kde.org/stable/release-service/$version/src/libkomparediff2-$version.tar.xz"
                     }
                 }
@@ -182,6 +183,7 @@
                         "type": "anitya",
                         "project-id": 8762,
                         "stable-only": true,
+                        "is-important": true,
                         "url-template": "https://download.kde.org/stable/frameworks/$major.$minor/krunner-$version.tar.xz"
                     }
                 }
@@ -263,6 +265,7 @@
                         "type": "anitya",
                         "project-id": 8761,
                         "stable-only": true,
+                        "is-important": true,
                         "url-template": "https://download.kde.org/stable/plasma/$version/libksysguard-$version.tar.xz"
                     }
                 }
@@ -283,6 +286,7 @@
                         "type": "anitya",
                         "project-id": 8763,
                         "stable-only": true,
+                        "is-important": true,
                         "url-template": "https://download.kde.org/stable/release-service/$version/src/konsole-$version.tar.xz"
                     }
                 }
@@ -300,6 +304,7 @@
                         "type": "anitya",
                         "project-id": 17733,
                         "stable-only": true,
+                        "is-main-source": true,
                         "url-template": "https://download.kde.org/stable/kdevelop-pg-qt/$version/src/kdevelop-pg-qt-$version.tar.xz"
                     }
                 }
@@ -330,6 +335,7 @@
                         "type": "anitya",
                         "project-id": 8763,
                         "stable-only": true,
+                        "is-main-source": true,
                         "url-template": "https://download.kde.org/stable/release-service/$version/src/kdevelop-$version.tar.xz"
                     }
                 }
@@ -350,6 +356,7 @@
                         "type": "anitya",
                         "project-id": 8763,
                         "stable-only": true,
+                        "is-main-source": true,
                         "url-template": "https://download.kde.org/stable/release-service/$version/src/kdev-python-$version.tar.xz"
                     }
                 }
@@ -370,6 +377,7 @@
                         "type": "anitya",
                         "project-id": 8763,
                         "stable-only": true,
+                        "is-main-source": true,
                         "url-template": "https://download.kde.org/stable/release-service/$version/src/kdev-php-$version.tar.xz"
                     }
                 }
@@ -387,6 +395,7 @@
                         "type": "anitya",
                         "project-id": 306,
                         "stable-only": true,
+                        "is-important": true,
                         "url-template": "https://github.com/Kitware/CMake/releases/download/v$version/cmake-$version.tar.gz"
                     }
                 }
