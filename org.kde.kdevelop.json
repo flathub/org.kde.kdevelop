@@ -36,8 +36,8 @@
             "sources": [
                 {
                     "type": "archive",
-                    "url": "https://github.com/danmar/cppcheck/archive/refs/tags/2.22.0.tar.gz",
-                    "sha256": "d74945deb2d50393430e07596b766f8a779512c7f60dac2a30ea64e059ece57b",
+                    "url": "https://github.com/danmar/cppcheck/archive/refs/tags/2.23.0.tar.gz",
+                    "sha256": "ea25fe22db2b8570f8a08b38ffd1d669ef08428a84e64a22089e5a9c5a1d17b6",
                     "x-checker-data": {
                         "type": "anitya",
                         "project-id": 357,
@@ -136,8 +136,8 @@
             "sources": [
                 {
                     "type": "archive",
-                    "url": "https://archives.boost.io/release/1.92.0/source/boost_1_92_0.tar.bz2",
-                    "sha256": "5c1d40cb8e19adbf740a4ec2da35b3e58f3f5804b1dce44deb53df72193cbc6c",
+                    "url": "https://archives.boost.io/release/1.93.0/source/boost_1_93_0.tar.bz2",
+                    "sha256": "f398a9271c363c7a6bb51f57734db9226dd8a89be2bad6792ba906c9e5b0febb",
                     "x-checker-data": {
                         "type": "anitya",
                         "project-id": 6845,
@@ -156,8 +156,8 @@
             "sources": [
                 {
                     "type": "archive",
-                    "url": "https://download.kde.org/stable/release-service/26.08.3/src/libkomparediff2-26.08.3.tar.xz",
-                    "sha256": "87c9e6b5dcf64463442f3748e4b7b79a85748def48c4d649152627e0b1836d4f",
+                    "url": "https://download.kde.org/stable/release-service/26.12.0/src/libkomparediff2-26.12.0.tar.xz",
+                    "sha256": "35d9c7df317f1452949429fd343acad6022f44377cd20b7971c72bff7f5ca714",
                     "x-checker-data": {
                         "type": "anitya",
                         "project-id": 8763,
@@ -177,8 +177,8 @@
             "sources": [
                 {
                     "type": "archive",
-                    "url": "https://download.kde.org/stable/frameworks/6.32/krunner-6.32.0.tar.xz",
-                    "sha256": "5f9729b5f160fdf17c676b8dd1c5edad861576d4793c1a20cd0cb23ff9d2052b",
+                    "url": "https://download.kde.org/stable/frameworks/6.33/krunner-6.33.0.tar.xz",
+                    "sha256": "341d42de71ca271a626e4556b591266cbb86cd273e8bdd010fec7e2a032a5d8c",
                     "x-checker-data": {
                         "type": "anitya",
                         "project-id": 8762,
@@ -280,8 +280,8 @@
             "sources": [
                 {
                     "type": "archive",
-                    "url": "https://download.kde.org/stable/release-service/26.08.3/src/konsole-26.08.3.tar.xz",
-                    "sha256": "3189d1d048300fbe0628eab001b8ea11bfd6fe4fb6c0bbabc7c5aa0461dad430",
+                    "url": "https://download.kde.org/stable/release-service/26.12.0/src/konsole-26.12.0.tar.xz",
+                    "sha256": "91713d56582b28da2545a12498791a40e53ffa1387945e2f23ace7b99ec3e3aa",
                     "x-checker-data": {
                         "type": "anitya",
                         "project-id": 8763,
@@ -329,8 +329,8 @@
             "sources": [
                 {
                     "type": "archive",
-                    "url": "https://download.kde.org/stable/release-service/26.08.3/src/kdevelop-26.08.3.tar.xz",
-                    "sha256": "30909673241fa5fd7cce31d7c28d8747c2de73874e9041efc518764ffc337267",
+                    "url": "https://download.kde.org/stable/release-service/26.12.0/src/kdevelop-26.12.0.tar.xz",
+                    "sha256": "843b13098b8bf23dbeab7108bebb289b03f4cf73b63c6de5cf13912e8a9389cf",
                     "x-checker-data": {
                         "type": "anitya",
                         "project-id": 8763,
@@ -350,8 +350,8 @@
             "sources": [
                 {
                     "type": "archive",
-                    "url": "https://download.kde.org/stable/release-service/26.08.3/src/kdev-python-26.08.3.tar.xz",
-                    "sha256": "13c86f3065d9eb7cb83e7ad686d2e6af586f23020a55a5dd7c4e338ae3d065ca",
+                    "url": "https://download.kde.org/stable/release-service/26.12.0/src/kdev-python-26.12.0.tar.xz",
+                    "sha256": "1d3c7f82f29e949397391111738e99470acfd6f4493699c747bc95704434f711",
                     "x-checker-data": {
                         "type": "anitya",
                         "project-id": 8763,
@@ -371,8 +371,8 @@
             "sources": [
                 {
                     "type": "archive",
-                    "url": "https://download.kde.org/stable/release-service/26.08.3/src/kdev-php-26.08.3.tar.xz",
-                    "sha256": "befcfaef6deb232fcc0c8a631706ef5ba937afb5cc5605c1a2f0ddbd3d6df211",
+                    "url": "https://download.kde.org/stable/release-service/26.12.0/src/kdev-php-26.12.0.tar.xz",
+                    "sha256": "c9942b9309d87055d7cd9695a441203019b17b74137f7f7a1ea664f855af0d45",
                     "x-checker-data": {
                         "type": "anitya",
                         "project-id": 8763,
