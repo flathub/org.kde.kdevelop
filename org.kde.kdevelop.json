@@ -36,8 +36,8 @@
             "sources": [
                 {
                     "type": "archive",
-                    "url": "https://github.com/danmar/cppcheck/archive/refs/tags/2.22.0.tar.gz",
-                    "sha256": "d74945deb2d50393430e07596b766f8a779512c7f60dac2a30ea64e059ece57b",
+                    "url": "https://github.com/danmar/cppcheck/archive/refs/tags/2.23.1.tar.gz",
+                    "sha256": "1d28cafa6605cb3cab438ba5f0437148ffc08686aa171fb662b7e1875f682618",
                     "x-checker-data": {
                         "type": "anitya",
                         "project-id": 357,
@@ -136,8 +136,8 @@
             "sources": [
                 {
                     "type": "archive",
-                    "url": "https://archives.boost.io/release/1.92.0/source/boost_1_92_0.tar.bz2",
-                    "sha256": "5c1d40cb8e19adbf740a4ec2da35b3e58f3f5804b1dce44deb53df72193cbc6c",
+                    "url": "https://archives.boost.io/release/1.93.0/source/boost_1_93_0.tar.bz2",
+                    "sha256": "f398a9271c363c7a6bb51f57734db9226dd8a89be2bad6792ba906c9e5b0febb",
                     "x-checker-data": {
                         "type": "anitya",
                         "project-id": 6845,
@@ -177,8 +177,8 @@
             "sources": [
                 {
                     "type": "archive",
-                    "url": "https://download.kde.org/stable/frameworks/6.32/krunner-6.32.0.tar.xz",
-                    "sha256": "5f9729b5f160fdf17c676b8dd1c5edad861576d4793c1a20cd0cb23ff9d2052b",
+                    "url": "https://download.kde.org/stable/frameworks/6.33/krunner-6.33.0.tar.xz",
+                    "sha256": "341d42de71ca271a626e4556b591266cbb86cd273e8bdd010fec7e2a032a5d8c",
                     "x-checker-data": {
                         "type": "anitya",
                         "project-id": 8762,
